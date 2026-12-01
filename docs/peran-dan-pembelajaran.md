@@ -9,17 +9,24 @@
 - Memperbaiki error database dan penerimaan pesan.
 - Mendemokan progres proyek kepada mentor (bersama tim).
 
-## Tantangan
-<!-- ISI: pilih 1-2 masalah nyata. Contoh format di bawah. -->
-**Masalah:** [ISI]
-**Penyebab:** [ISI]
-**Yang saya lakukan:** [ISI]
-**Hasil:** [ISI]
-
 ## Yang saya pelajari
-- [ISI]
-- [ISI]
-- [ISI]
+1. Data pada perangkat Ekiosk beserta sumber daya dari perangkat 
+dikirim secara real-time ke server menggunakan protokol 
+MQTT sehingga memungkinkan operator untuk memantau dan 
+mengendalikan sistem secara berkala. 
+2. Antarmuka grafis pengguna (GUI) dirancang dan dikembangkan 
+menggunakan Visual Basic .NET dengan tujuan memberikan 
+kemudahan bagi pengguna dalam mengoperasikan sistem dan 
+fitur kontrol yang mendukung interaksi langsung terhadap 
+sistem. 
+3. Implementasi GUI menggunakan Visual Basic .NET yang 
+terintegrasi secara langsung dengan database SQL berperan  
+untuk mengelola data perangkat Ekiosk, termasuk proses 
+pendaftaran, pengeditan, dan penghapusan data. 
+4. Kerja praktik ini menunjukkan pentingnya kemudahan layanan 
+antarmuka untuk mendukung proses produksi serta kemampuan 
+teknis di bidang pemrograman, komunikasi data, dan 
+pengelolaan database.
 
 ## Jika dikembangkan lagi
 - Enkripsi MQTT (TLS) dan hak akses per topik.
