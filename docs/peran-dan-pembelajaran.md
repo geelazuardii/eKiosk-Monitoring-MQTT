@@ -1,6 +1,6 @@
 # Peran Saya dan Pembelajaran
 
-## Kegiatan saya (berdasarkan logbook KP)
+## Kegiatan saya 
 - Memperbaiki dan menyesuaikan tampilan GUI.
 - Menambahkan database SQL pada aplikasi server.
 - Menghubungkan aplikasi E-Kiosk dan laptop server dengan MQTT.
