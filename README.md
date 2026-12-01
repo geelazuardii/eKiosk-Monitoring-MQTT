@@ -42,8 +42,5 @@ Uji 20 menit, 10 sampel (satu tiap 2 menit): rata-rata **515,45 ms**, median **4
 - [Peran dan pembelajaran](docs/peran-dan-pembelajaran.md)
 - [Menjalankan demo](demo/README.md)
 
-## Tentang folder `demo/`
-Demo Python ini **dibuat terpisah setelah Kerja Praktik, dengan bantuan AI**, untuk menggambarkan konsep publish-subscribe. Ini bukan kode asli proyek. Topik, format pesan, database (SQLite), QoS, dan Last Will pada demo juga berbeda dari proyek asli.
-
 ## Kerahasiaan
 Kode sumber asli, konfigurasi jaringan, tangkapan layar internal, dan data perusahaan tidak disertakan.
