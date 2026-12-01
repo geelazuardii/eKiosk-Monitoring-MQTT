@@ -13,12 +13,16 @@ E-Kiosk dipakai untuk mencatat aktivitas kerja di area produksi. Gangguan jaring
 - Admin dapat mengelola daftar perangkat (tambah, cari, ubah, hapus), maksimal 20 perangkat.
 - Data perangkat dan pesan disimpan di MySQL.
 
+## Diagram Alur (Flowchart)
 ```mermaid
 flowchart LR
     K["E-Kiosk<br/>(publisher)"] -->|MQTT| B(("Broker MQTT"))
     B -->|MQTT| A["Aplikasi Admin<br/>(subscriber)"]
     A <--> D[("MySQL")]
 ```
+
+## Desain Sistem
+![Dashboard Monitoring](docs/images/desainsistem_ekiosk.png)
 
 ## Teknologi (proyek asli)
 | Bagian | Teknologi |
