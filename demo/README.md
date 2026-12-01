@@ -1,6 +1,4 @@
-# Demo Konsep (Data Palsu)
-
-Dibuat terpisah setelah Kerja Praktik dengan bantuan AI. Bukan kode proyek asli.
+# Demo Konsep 
 
 ## Kebutuhan
 - Python 3.9 atau lebih baru
