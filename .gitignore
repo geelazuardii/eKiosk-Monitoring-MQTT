@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+*.db
+.env
+*.log
+bin/
+obj/
+.vs/
+*.user
+*.config
+# dokumen internal
+*.pdf
+*.pptx
+*.docx
