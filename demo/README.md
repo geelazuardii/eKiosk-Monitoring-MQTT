@@ -1,4 +1,7 @@
-# Demo Konsep 
+# Demo 
+
+## Dokumentasi Video Demo
+https://github.com/geelazuardii/eKiosk-Monitoring-MQTT/issues/1#issue-6720143959
 
 ## Kebutuhan
 - Python 3.9 atau lebih baru
