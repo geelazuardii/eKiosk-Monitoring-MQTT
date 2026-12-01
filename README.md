@@ -22,7 +22,7 @@ flowchart LR
 ```
 
 ## Desain Sistem
-![Dashboard Monitoring](docs/images/desainsistem_ekiosk.png)
+![Dashboard Monitoring](docs/desainsistem_ekiosk.png)
 
 ## Teknologi (proyek asli)
 | Bagian | Teknologi |
